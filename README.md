@@ -1,5 +1,7 @@
 # Canopy
 
+[![CI](https://github.com/G-aUr-aV/canopy/actions/workflows/ci.yml/badge.svg)](https://github.com/G-aUr-aV/canopy/actions/workflows/ci.yml)
+
 A read-only Linux and EC2 observatory with resource metrics, process and service views, and a bounded source/Markdown reader. Uses React, TypeScript, Vite, FastAPI and psutil. No metrics database is required.
 
 ## Develop and verify
